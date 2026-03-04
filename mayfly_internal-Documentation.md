@@ -1,6 +1,11 @@
 _mayfly_internal_ Documentation
 
-[[NB_predictions]]\
-[[label_imageset]]\
-[[visualize_predictions]]
+[[get_slices]]\
+[[grey_if_true]]\
+[[image_summary]]\
+[[NB_pred_single]]\
+[[NB_predict_on_images]]\
+[[pre_summary]]\
+[[to_chunks]]\
+[[zoom_out]]
 
