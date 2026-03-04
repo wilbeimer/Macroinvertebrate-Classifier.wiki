@@ -1,4 +1,4 @@
 Welcome to the Macroinvertebrate-Classifier wiki
 
-`mayflylib.py`[[mayflylib Documentation]]\
-`mayfly_internal.py`
+[[mayflylib|mayflylib Documentation]]\
+[[mayfly_internal|mayfly_internal Documentation]]
