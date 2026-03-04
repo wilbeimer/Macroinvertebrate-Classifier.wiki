@@ -1,5 +1,7 @@
 _mayfly_internal_ Documentation
 
+[[Home]]
+
 [[get_slices]]\
 [[grey_if_true]]\
 [[image_summary]]\
